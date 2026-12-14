@@ -1,0 +1,101 @@
+{
+  "brandHome": "ASAL — home",
+  "navigation": "Main navigation",
+  "language": "Website language",
+  "skip": "Skip to content",
+  "announcement": "A small apiary. A great love for nature.",
+  "origin": "Made in Tajikistan",
+  "natural": "natural",
+  "weight": "250 g",
+  "close": "Close",
+  "composition": "Ingredients",
+  "pureHoney": "100% natural honey",
+  "netWeight": "Net weight",
+  "storage": "Store in a cool, dry place away from direct sunlight.",
+  "backCollection": "Back to collection",
+  "nav": {
+    "home": "Home",
+    "collection": "Collection",
+    "about": "Our story"
+  },
+  "hero": {
+    "eyebrow": "Nature knows the recipe",
+    "title": "The best things",
+    "accent": "come naturally.",
+    "description": "Pure honey from the mountain meadows of Tajikistan. Sunshine, wildflower aromas, and nothing extra — in every jar.",
+    "cta": "Explore the collection",
+    "footnote": "Made by bees.",
+    "footnoteBold": "Carefully gathered for you.",
+    "artCaption": "Honey with a mountain soul"
+  },
+  "values": {
+    "pure": "Just honey. Nothing added.",
+    "care": "With care for every bee",
+    "origin": "From the heart of Tajikistan"
+  },
+  "intro": {
+    "eyebrow": "Back to our roots",
+    "title": "Good things",
+    "accent": "take their time.",
+    "description": "Nature has its own rhythm. We simply follow it: caring for bees, letting honey mature, and keeping everything that makes it special.",
+    "cta": "Get to know us"
+  },
+  "homeCollection": "Three characters. One nature.",
+  "collection": {
+    "eyebrow": "Our collection",
+    "title": "A taste of",
+    "accent": "nature itself.",
+    "description": "From delicate wildflower to rich forest honey. Find a little sweetness for your everyday rituals.",
+    "filterLabel": "Filter honey varieties",
+    "count": "Varieties: {{count}}",
+    "noteTitle": "A little different every season",
+    "note": "Honey’s colour and texture depend on the flowers and the weather. Crystallisation is a natural process that does not affect its quality."
+  },
+  "filters": {
+    "all": "All varieties",
+    "mountain": "Mountain",
+    "flower": "Wildflower",
+    "forest": "Forest"
+  },
+  "products": {
+    "mountain": {
+      "tag": "Our favourite",
+      "name": "Mountain honey",
+      "notes": "Meadow herbs · mellow spice",
+      "description": "Full-bodied honey with the fragrance of mountain herbs and a long, warm finish. Pair with herbal tea, aged cheese, or a slice of freshly baked bread."
+    },
+    "flower": {
+      "tag": "Light and delicate",
+      "name": "Wildflower honey",
+      "notes": "Wildflowers · gentle sweetness",
+      "description": "A light, delicate honey with subtle floral notes. Spoon it over morning porridge, plain yoghurt, or freshly made pancakes."
+    },
+    "forest": {
+      "tag": "Rich and bold",
+      "name": "Forest honey",
+      "notes": "Woody notes · caramel",
+      "description": "Dark honey with a deep aroma, hints of caramel, and a gently robust finish. Especially lovely with nuts, toast, and strong tea."
+    }
+  },
+  "about": {
+    "eyebrow": "Our story",
+    "title": "Roots in the mountains.",
+    "accent": "Heart in the craft.",
+    "chapter": "Where we come from",
+    "storyTitle": "It begins with respect for nature.",
+    "storyOne": "ASAL is a concept for a small apiary in Tajikistan. Our name means “honey”: a simple word that holds everything we cherish.",
+    "storyTwo": "We believe in honest ingredients and thoughtful work. In honey that smells of flowers, unhurried breakfasts, and the joy of sharing good things.",
+    "signature": "With warmth, the ASAL team",
+    "natureTitle": "Listen to nature",
+    "natureText": "Take a gentle approach to beekeeping and remember: the bees are at the heart of it all.",
+    "timeTitle": "Give it time",
+    "timeText": "Let natural processes unfold. Good honey has its own season and its own rhythm.",
+    "honestyTitle": "Keep it honest",
+    "honestyText": "Talk about our products in plain words. Value flavour and quality above big promises.",
+    "end": "A little warmth for your table."
+  },
+  "footer": {
+    "tagline": "Nature in every spoonful.",
+    "note": "An educational project for a fictional brand. Made with attention to detail."
+  }
+}
